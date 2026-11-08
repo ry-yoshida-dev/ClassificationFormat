@@ -32,10 +32,9 @@ See [src/classification_format](src/classification_format/README.md) for the pac
 
 ```bash
 pip install git+https://github.com/ry-yoshida-dev/ClassificationFormat.git
-pip install -e ".[dev]"
 ```
 
-## Examples
+## Usage
 
 ```python
 from pathlib import Path
