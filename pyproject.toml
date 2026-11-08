@@ -25,7 +25,7 @@ Homepage = "https://github.com/ry-yoshida-dev/ClassificationFormat"
 "Bug Tracker" = "https://github.com/ry-yoshida-dev/ClassificationFormat/issues"
 
 [project.optional-dependencies]
-dev = ["pytest>=8.0", "mypy", "basedpyright", "ruff"]
+dev = ["pytest>=8.0", "mypy>=2.4", "basedpyright>=1.40", "ruff>=0.17"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -53,3 +53,6 @@ target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B", "SIM", "RUF", "N"]
+
+[tool.uv]
+exclude-newer = "7 days"
