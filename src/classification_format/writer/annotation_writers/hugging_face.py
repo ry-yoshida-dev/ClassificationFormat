@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 
 from ...annotation import AnnotationDataset, ImageAnnotation, LabelAnnotation, LabelCardinality
-from ..base import AnnotationWriter
+from ..annotation_writer import AnnotationWriter
 from ..image_transfer import ImageTransfer
 from ..json_value import JsonValue
 

@@ -2,8 +2,8 @@ import csv
 from pathlib import Path
 
 from ...annotation import AnnotationDataset, ImageAnnotation, LabelAnnotation, LabelPresence
-from ..base import AnnotationWriter
-from .csv_layout import CsvLayout
+from ..annotation_writer import AnnotationWriter
+from ..csv_layout import CsvLayout
 
 
 class CsvWriter(AnnotationWriter):

@@ -1,6 +1,7 @@
 from .annotation_format import AnnotationFormat
-from .base import AnnotationWriter
-from .formats import CsvLayout, CsvWriter, HuggingFaceWriter, ImageFolderWriter, OpenImagesWriter, PascalVocWriter
+from .annotation_writer import AnnotationWriter
+from .annotation_writers import CsvWriter, HuggingFaceWriter, ImageFolderWriter, OpenImagesWriter, PascalVocWriter
+from .csv_layout import CsvLayout
 from .image_transfer import ImageTransfer
 from .json_value import JsonValue
 

@@ -1,7 +1,7 @@
 from enum import Enum
 
-from .base import AnnotationWriter
-from .formats import CsvWriter, HuggingFaceWriter, ImageFolderWriter, OpenImagesWriter, PascalVocWriter
+from .annotation_writer import AnnotationWriter
+from .annotation_writers import CsvWriter, HuggingFaceWriter, ImageFolderWriter, OpenImagesWriter, PascalVocWriter
 
 
 class AnnotationFormat(Enum):

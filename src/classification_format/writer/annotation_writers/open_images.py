@@ -2,7 +2,7 @@ import csv
 from pathlib import Path
 
 from ...annotation import AnnotationDataset, LabelAnnotation, LabelPresence
-from ..base import AnnotationWriter
+from ..annotation_writer import AnnotationWriter
 
 
 class OpenImagesWriter(AnnotationWriter):
